@@ -1,415 +1,1210 @@
 {
- "atualizado": "22/12/2026",
- "dezembro_ate": "21/12/2026",
- "ano": {
-  "casais": 5171,
-  "vendas": 679,
-  "vgv": 57621981.42,
-  "cancel": 520,
-  "q": 3529,
-  "nq": 1610,
-  "brindes_q": 11944,
-  "brindes_v": 978745.35,
-  "bruto_q": 1199,
-  "bruto_v": 102029416.04,
-  "cancel_q": 520,
-  "cancel_v": 44407434.62,
-  "ativo_q": 679,
-  "ativo_v": 57621981.42
- },
- "meses": [
-  {
-   "mes": "Jan",
-   "casais": 370,
-   "vendas": 30,
-   "vgv": 2605215.22,
-   "cancel": 36,
-   "q": 265,
-   "nq": 104,
-   "brindes_q": 610,
-   "brindes_v": 54534.8,
-   "bruto_q": 66,
-   "bruto_v": 5719940.97,
-   "cancel_q": 36,
-   "cancel_v": 3114725.75,
-   "ativo_q": 30,
-   "ativo_v": 2605215.22
+  "atualizado": "22/12/2026",
+  "dezembro_ate": "21/12/2026",
+  "ano": {
+    "casais": 5171,
+    "vendas": 679,
+    "vgv": 57621981.42,
+    "cancel": 520,
+    "q": 3529,
+    "nq": 1610,
+    "brindes_q": 11944,
+    "brindes_v": 978745.35,
+    "bruto_q": 1199,
+    "bruto_v": 102029416.04,
+    "cancel_q": 520,
+    "cancel_v": 44407434.62,
+    "ativo_q": 679,
+    "ativo_v": 57621981.42
   },
-  {
-   "mes": "Fev",
-   "casais": 264,
-   "vendas": 21,
-   "vgv": 1880000.0,
-   "cancel": 17,
-   "q": 195,
-   "nq": 68,
-   "brindes_q": 398,
-   "brindes_v": 36198.87,
-   "bruto_q": 38,
-   "bruto_v": 3236000.0,
-   "cancel_q": 17,
-   "cancel_v": 1356000.0,
-   "ativo_q": 21,
-   "ativo_v": 1880000.0
+  "meses": [
+    {
+      "mes": "Jan",
+      "casais": 370,
+      "vendas": 30,
+      "vgv": 2605215.22,
+      "cancel": 36,
+      "q": 265,
+      "nq": 104,
+      "brindes_q": 610,
+      "brindes_v": 54534.8,
+      "bruto_q": 66,
+      "bruto_v": 5719940.97,
+      "cancel_q": 36,
+      "cancel_v": 3114725.75,
+      "ativo_q": 30,
+      "ativo_v": 2605215.22
+    },
+    {
+      "mes": "Fev",
+      "casais": 264,
+      "vendas": 21,
+      "vgv": 1880000.0,
+      "cancel": 17,
+      "q": 195,
+      "nq": 68,
+      "brindes_q": 398,
+      "brindes_v": 36198.87,
+      "bruto_q": 38,
+      "bruto_v": 3236000.0,
+      "cancel_q": 17,
+      "cancel_v": 1356000.0,
+      "ativo_q": 21,
+      "ativo_v": 1880000.0
+    },
+    {
+      "mes": "Mar",
+      "casais": 338,
+      "vendas": 26,
+      "vgv": 2106906.08,
+      "cancel": 46,
+      "q": 237,
+      "nq": 98,
+      "brindes_q": 544,
+      "brindes_v": 50241.76,
+      "bruto_q": 72,
+      "bruto_v": 5890734.08,
+      "cancel_q": 46,
+      "cancel_v": 3783828.0,
+      "ativo_q": 26,
+      "ativo_v": 2106906.08
+    },
+    {
+      "mes": "Abr",
+      "casais": 386,
+      "vendas": 52,
+      "vgv": 4424698.0,
+      "cancel": 51,
+      "q": 283,
+      "nq": 102,
+      "brindes_q": 666,
+      "brindes_v": 57853.03,
+      "bruto_q": 103,
+      "bruto_v": 8794779.0,
+      "cancel_q": 51,
+      "cancel_v": 4370081.0,
+      "ativo_q": 52,
+      "ativo_v": 4424698.0
+    },
+    {
+      "mes": "Mai",
+      "casais": 413,
+      "vendas": 64,
+      "vgv": 5702420.0,
+      "cancel": 53,
+      "q": 272,
+      "nq": 136,
+      "brindes_q": 720,
+      "brindes_v": 63232.48,
+      "bruto_q": 117,
+      "bruto_v": 10239064.0,
+      "cancel_q": 53,
+      "cancel_v": 4536644.0,
+      "ativo_q": 64,
+      "ativo_v": 5702420.0
+    },
+    {
+      "mes": "Jun",
+      "casais": 464,
+      "vendas": 58,
+      "vgv": 5120600.0,
+      "cancel": 59,
+      "q": 317,
+      "nq": 144,
+      "brindes_q": 849,
+      "brindes_v": 73143.55,
+      "bruto_q": 117,
+      "bruto_v": 10362620.0,
+      "cancel_q": 59,
+      "cancel_v": 5242020.0,
+      "ativo_q": 58,
+      "ativo_v": 5120600.0
+    },
+    {
+      "mes": "Jul",
+      "casais": 717,
+      "vendas": 90,
+      "vgv": 7384600.0,
+      "cancel": 92,
+      "q": 532,
+      "nq": 182,
+      "brindes_q": 1777,
+      "brindes_v": 141821.16,
+      "bruto_q": 182,
+      "bruto_v": 15162876.0,
+      "cancel_q": 92,
+      "cancel_v": 7778276.0,
+      "ativo_q": 90,
+      "ativo_v": 7384600.0
+    },
+    {
+      "mes": "Ago",
+      "casais": 384,
+      "vendas": 79,
+      "vgv": 6465734.16,
+      "cancel": 35,
+      "q": 261,
+      "nq": 123,
+      "brindes_q": 1070,
+      "brindes_v": 82381.4,
+      "bruto_q": 114,
+      "bruto_v": 9482310.07,
+      "cancel_q": 35,
+      "cancel_v": 3016575.91,
+      "ativo_q": 79,
+      "ativo_v": 6465734.16
+    },
+    {
+      "mes": "Set",
+      "casais": 444,
+      "vendas": 51,
+      "vgv": 4431150.0,
+      "cancel": 54,
+      "q": 293,
+      "nq": 148,
+      "brindes_q": 1371,
+      "brindes_v": 104662.89,
+      "bruto_q": 105,
+      "bruto_v": 8961589.96,
+      "cancel_q": 54,
+      "cancel_v": 4530439.96,
+      "ativo_q": 51,
+      "ativo_v": 4431150.0
+    },
+    {
+      "mes": "Out",
+      "casais": 429,
+      "vendas": 53,
+      "vgv": 4365228.0,
+      "cancel": 34,
+      "q": 282,
+      "nq": 145,
+      "brindes_q": 1367,
+      "brindes_v": 106278.75,
+      "bruto_q": 87,
+      "bruto_v": 7382302.0,
+      "cancel_q": 34,
+      "cancel_v": 3017074.0,
+      "ativo_q": 53,
+      "ativo_v": 4365228.0
+    },
+    {
+      "mes": "Nov",
+      "casais": 490,
+      "vendas": 86,
+      "vgv": 7140592.8,
+      "cancel": 38,
+      "q": 306,
+      "nq": 180,
+      "brindes_q": 1417,
+      "brindes_v": 112267.03,
+      "bruto_q": 124,
+      "bruto_v": 10404362.8,
+      "cancel_q": 38,
+      "cancel_v": 3263770.0,
+      "ativo_q": 86,
+      "ativo_v": 7140592.8
+    },
+    {
+      "mes": "Dez*",
+      "casais": 472,
+      "vendas": 69,
+      "vgv": 5994837.16,
+      "cancel": 5,
+      "q": 286,
+      "nq": 180,
+      "brindes_q": 1155,
+      "brindes_v": 96129.63,
+      "bruto_q": 74,
+      "bruto_v": 6392837.16,
+      "cancel_q": 5,
+      "cancel_v": 398000.0,
+      "ativo_q": 69,
+      "ativo_v": 5994837.16
+    }
+  ],
+  "ranking": [
+    [
+      "Ana Caroline",
+      [
+        243,
+        35,
+        4366634.16
+      ]
+    ],
+    [
+      "Pedro Henrique Gomes Santos",
+      [
+        366,
+        32,
+        4275000.0
+      ]
+    ],
+    [
+      "Josyene Freitas",
+      [
+        232,
+        29,
+        3738898.0
+      ]
+    ],
+    [
+      "Jessica Barbosa",
+      [
+        168,
+        18,
+        3510890.0
+      ]
+    ],
+    [
+      "Larissa Ribeiro",
+      [
+        194,
+        30,
+        3502916.08
+      ]
+    ],
+    [
+      "Ricardo Maltchik",
+      [
+        370,
+        23,
+        3084600.0
+      ]
+    ],
+    [
+      "Paulo Victor Ortiz",
+      [
+        208,
+        26,
+        2877688.0
+      ]
+    ],
+    [
+      "Andre Carriço",
+      [
+        147,
+        16,
+        2543420.0
+      ]
+    ],
+    [
+      "Marcio Alfaia",
+      [
+        130,
+        16,
+        2247900.0
+      ]
+    ],
+    [
+      "Adriano Moreira",
+      [
+        195,
+        16,
+        2064600.0
+      ]
+    ],
+    [
+      "Manara Alexandre Sousa",
+      [
+        77,
+        12,
+        1961200.0
+      ]
+    ],
+    [
+      "Marlon Cruz Goncalves",
+      [
+        90,
+        14,
+        1831100.0
+      ]
+    ],
+    [
+      "Matheus Domingos Santos",
+      [
+        166,
+        11,
+        1747700.0
+      ]
+    ],
+    [
+      "Larissa Vitoria",
+      [
+        120,
+        11,
+        1613080.0
+      ]
+    ],
+    [
+      "Francisco Antonio Rodrigues",
+      [
+        121,
+        12,
+        1595080.0
+      ]
+    ]
+  ],
+  "locais": [
+    [
+      "Parque Dreams",
+      [
+        3373,
+        328,
+        41208950.12
+      ]
+    ],
+    [
+      "Baden Baden",
+      [
+        651,
+        50,
+        6586600.0
+      ]
+    ],
+    [
+      "Frente Da Sala Dream",
+      [
+        524,
+        31,
+        4015997.16
+      ]
+    ],
+    [
+      "Renner",
+      [
+        52,
+        12,
+        1554000.0
+      ]
+    ],
+    [
+      "Agendamento",
+      [
+        92,
+        8,
+        1332280.0
+      ]
+    ],
+    [
+      "Esquina 1",
+      [
+        185,
+        5,
+        837989.89
+      ]
+    ],
+    [
+      "Igreja",
+      [
+        58,
+        5,
+        667900.0
+      ]
+    ],
+    [
+      "Sem local",
+      [
+        21,
+        4,
+        420690.0
+      ]
+    ]
+  ],
+  "regra": "Vendas em COTAS: bruto = ativo + cancelado. CANCELADO/CANCELMESA/CANCELADOREV contam como cota cancelada. Em linha mista, o Valor vendido e rateado igualmente entre as cotas da linha. Ranking/locais seguem em compradores, rotulados.",
+  "rankings_por_funcao": {
+    "captador": [
+      [
+        "Ana Caroline",
+        [
+          243,
+          35,
+          4366634.16
+        ]
+      ],
+      [
+        "Pedro Henrique Gomes Santos",
+        [
+          366,
+          32,
+          4275000.0
+        ]
+      ],
+      [
+        "Josyene Freitas",
+        [
+          232,
+          29,
+          3738898.0
+        ]
+      ],
+      [
+        "Jessica Barbosa",
+        [
+          168,
+          18,
+          3510890.0
+        ]
+      ],
+      [
+        "Larissa Ribeiro",
+        [
+          194,
+          30,
+          3502916.08
+        ]
+      ],
+      [
+        "Ricardo Maltchik",
+        [
+          370,
+          23,
+          3084600.0
+        ]
+      ],
+      [
+        "Paulo Victor Ortiz",
+        [
+          208,
+          26,
+          2877688.0
+        ]
+      ],
+      [
+        "Andre Carriço",
+        [
+          147,
+          16,
+          2543420.0
+        ]
+      ],
+      [
+        "Marcio Alfaia",
+        [
+          130,
+          16,
+          2247900.0
+        ]
+      ],
+      [
+        "Adriano Moreira",
+        [
+          195,
+          16,
+          2064600.0
+        ]
+      ],
+      [
+        "Manara Alexandre Sousa",
+        [
+          77,
+          12,
+          1961200.0
+        ]
+      ],
+      [
+        "Marlon Cruz Goncalves",
+        [
+          90,
+          14,
+          1831100.0
+        ]
+      ],
+      [
+        "Matheus Domingos Santos",
+        [
+          166,
+          11,
+          1747700.0
+        ]
+      ],
+      [
+        "Larissa Vitoria",
+        [
+          120,
+          11,
+          1613080.0
+        ]
+      ],
+      [
+        "Francisco Antonio Rodrigues",
+        [
+          121,
+          12,
+          1595080.0
+        ]
+      ]
+    ],
+    "consultor": [
+      [
+        "Alex De Mendes Brito",
+        [
+          406,
+          43,
+          7608680.0
+        ]
+      ],
+      [
+        "Karina Fontan Nascimento",
+        [
+          289,
+          33,
+          4961399.0
+        ]
+      ],
+      [
+        "Gabriella Furtado Gomes Figuei",
+        [
+          358,
+          24,
+          4173534.16
+        ]
+      ],
+      [
+        "Stella Christy Dias",
+        [
+          305,
+          31,
+          4130400.0
+        ]
+      ],
+      [
+        "Renata Dorado",
+        [
+          197,
+          26,
+          3791900.0
+        ]
+      ],
+      [
+        "Jessica De Lima Ribeiro",
+        [
+          219,
+          32,
+          3566798.64
+        ]
+      ],
+      [
+        "Daniela Gomes Da Silva",
+        [
+          256,
+          32,
+          3047600.0
+        ]
+      ],
+      [
+        "Rutemberg Correia",
+        [
+          213,
+          22,
+          2732600.0
+        ]
+      ],
+      [
+        "Bianca Duarte",
+        [
+          274,
+          17,
+          2289199.0
+        ]
+      ],
+      [
+        "Cristiane Aparecida Diniz",
+        [
+          174,
+          25,
+          2105140.0
+        ]
+      ],
+      [
+        "Meg De Loiola Lima",
+        [
+          251,
+          14,
+          2104446.08
+        ]
+      ],
+      [
+        "Marcelo Jose Dos Santos",
+        [
+          106,
+          17,
+          1899900.0
+        ]
+      ],
+      [
+        "Thamires Fernandes Moreira",
+        [
+          314,
+          17,
+          1835700.0
+        ]
+      ],
+      [
+        "Antonio Pereira Junior",
+        [
+          151,
+          16,
+          1810800.0
+        ]
+      ],
+      [
+        "Guilherme Santos Batista",
+        [
+          153,
+          11,
+          1551540.97
+        ]
+      ]
+    ],
+    "closer": [
+      [
+        "Bianca Santos",
+        [
+          726,
+          59,
+          7118607.0
+        ]
+      ],
+      [
+        "Daniel Marcos Rocha De Oliveir",
+        [
+          641,
+          49,
+          7025484.16
+        ]
+      ],
+      [
+        "Fabricio Lelis Bignardi",
+        [
+          677,
+          61,
+          6608680.0
+        ]
+      ],
+      [
+        "Luis Alves Do Amaral Neto",
+        [
+          634,
+          41,
+          6261499.0
+        ]
+      ],
+      [
+        "Marcos Leandro Muniz",
+        [
+          396,
+          58,
+          5854234.16
+        ]
+      ],
+      [
+        "Jose Neto",
+        [
+          323,
+          28,
+          4672026.08
+        ]
+      ],
+      [
+        "Alex De Mendes Brito",
+        [
+          273,
+          25,
+          4632090.0
+        ]
+      ],
+      [
+        "Gustavo Cardoso Weber",
+        [
+          314,
+          35,
+          3551900.0
+        ]
+      ],
+      [
+        "Rutemberg Correia",
+        [
+          230,
+          24,
+          3256600.0
+        ]
+      ],
+      [
+        "Jessica De Lima Ribeiro",
+        [
+          126,
+          23,
+          2399985.8
+        ]
+      ],
+      [
+        "Kimberly Cristina Tavares",
+        [
+          89,
+          13,
+          1945540.97
+        ]
+      ],
+      [
+        "Renata Bueno",
+        [
+          123,
+          10,
+          1512800.0
+        ]
+      ],
+      [
+        "Joao Paulo Leao Fernandes",
+        [
+          70,
+          10,
+          801940.0
+        ]
+      ],
+      [
+        "Amanda Dorado",
+        [
+          111,
+          4,
+          485000.0
+        ]
+      ],
+      [
+        "Eugenio Peixoto Wanderley",
+        [
+          61,
+          4,
+          450000.0
+        ]
+      ]
+    ],
+    "todos": [
+      [
+        "Alex De Mendes Brito",
+        [
+          490,
+          50,
+          8539770.0
+        ]
+      ],
+      [
+        "Bianca Santos",
+        [
+          726,
+          59,
+          7118607.0
+        ]
+      ],
+      [
+        "Daniel Marcos Rocha De Oliveir",
+        [
+          641,
+          49,
+          7025484.16
+        ]
+      ],
+      [
+        "Fabricio Lelis Bignardi",
+        [
+          677,
+          61,
+          6608680.0
+        ]
+      ],
+      [
+        "Luis Alves Do Amaral Neto",
+        [
+          638,
+          41,
+          6261499.0
+        ]
+      ],
+      [
+        "Marcos Leandro Muniz",
+        [
+          396,
+          58,
+          5854234.16
+        ]
+      ],
+      [
+        "Karina Fontan Nascimento",
+        [
+          289,
+          33,
+          4961399.0
+        ]
+      ],
+      [
+        "Jose Neto",
+        [
+          323,
+          28,
+          4672026.08
+        ]
+      ],
+      [
+        "Jessica De Lima Ribeiro",
+        [
+          280,
+          42,
+          4420035.8
+        ]
+      ],
+      [
+        "Ana Caroline",
+        [
+          243,
+          35,
+          4366634.16
+        ]
+      ],
+      [
+        "Pedro Henrique Gomes Santos",
+        [
+          366,
+          32,
+          4275000.0
+        ]
+      ],
+      [
+        "Gabriella Furtado Gomes Figuei",
+        [
+          358,
+          24,
+          4173534.16
+        ]
+      ],
+      [
+        "Stella Christy Dias",
+        [
+          305,
+          31,
+          4130400.0
+        ]
+      ],
+      [
+        "Renata Dorado",
+        [
+          197,
+          26,
+          3791900.0
+        ]
+      ],
+      [
+        "Josyene Freitas",
+        [
+          232,
+          29,
+          3738898.0
+        ]
+      ]
+    ]
   },
-  {
-   "mes": "Mar",
-   "casais": 338,
-   "vendas": 26,
-   "vgv": 2106906.08,
-   "cancel": 46,
-   "q": 237,
-   "nq": 98,
-   "brindes_q": 544,
-   "brindes_v": 50241.76,
-   "bruto_q": 72,
-   "bruto_v": 5890734.08,
-   "cancel_q": 46,
-   "cancel_v": 3783828.0,
-   "ativo_q": 26,
-   "ativo_v": 2106906.08
+  "locais_por_funcao": {
+    "captador": [
+      [
+        "Parque Dreams",
+        [
+          3373,
+          328,
+          41208950.12
+        ]
+      ],
+      [
+        "Baden Baden",
+        [
+          651,
+          50,
+          6586600.0
+        ]
+      ],
+      [
+        "Frente Da Sala Dream",
+        [
+          524,
+          31,
+          4015997.16
+        ]
+      ],
+      [
+        "Renner",
+        [
+          52,
+          12,
+          1554000.0
+        ]
+      ],
+      [
+        "Agendamento",
+        [
+          92,
+          8,
+          1332280.0
+        ]
+      ],
+      [
+        "Esquina 1",
+        [
+          185,
+          5,
+          837989.89
+        ]
+      ],
+      [
+        "Igreja",
+        [
+          58,
+          5,
+          667900.0
+        ]
+      ],
+      [
+        "Sem local",
+        [
+          21,
+          4,
+          420690.0
+        ]
+      ]
+    ],
+    "consultor": [
+      [
+        "Parque Dreams",
+        [
+          3373,
+          328,
+          41208950.12
+        ]
+      ],
+      [
+        "Baden Baden",
+        [
+          651,
+          50,
+          6586600.0
+        ]
+      ],
+      [
+        "Frente Da Sala Dream",
+        [
+          524,
+          31,
+          4015997.16
+        ]
+      ],
+      [
+        "Renner",
+        [
+          52,
+          12,
+          1554000.0
+        ]
+      ],
+      [
+        "Agendamento",
+        [
+          92,
+          8,
+          1332280.0
+        ]
+      ],
+      [
+        "Esquina 1",
+        [
+          185,
+          5,
+          837989.89
+        ]
+      ],
+      [
+        "Igreja",
+        [
+          58,
+          5,
+          667900.0
+        ]
+      ],
+      [
+        "Sem local",
+        [
+          21,
+          4,
+          420690.0
+        ]
+      ]
+    ],
+    "closer": [
+      [
+        "Parque Dreams",
+        [
+          3348,
+          328,
+          41208950.12
+        ]
+      ],
+      [
+        "Baden Baden",
+        [
+          646,
+          50,
+          6586600.0
+        ]
+      ],
+      [
+        "Frente Da Sala Dream",
+        [
+          517,
+          31,
+          4015997.16
+        ]
+      ],
+      [
+        "Renner",
+        [
+          52,
+          12,
+          1554000.0
+        ]
+      ],
+      [
+        "Agendamento",
+        [
+          92,
+          8,
+          1332280.0
+        ]
+      ],
+      [
+        "Esquina 1",
+        [
+          182,
+          5,
+          837989.89
+        ]
+      ],
+      [
+        "Igreja",
+        [
+          58,
+          5,
+          667900.0
+        ]
+      ],
+      [
+        "Sem local",
+        [
+          20,
+          4,
+          420690.0
+        ]
+      ]
+    ],
+    "todos": [
+      [
+        "Parque Dreams",
+        [
+          3373,
+          328,
+          41208950.12
+        ]
+      ],
+      [
+        "Baden Baden",
+        [
+          651,
+          50,
+          6586600.0
+        ]
+      ],
+      [
+        "Frente Da Sala Dream",
+        [
+          524,
+          31,
+          4015997.16
+        ]
+      ],
+      [
+        "Renner",
+        [
+          52,
+          12,
+          1554000.0
+        ]
+      ],
+      [
+        "Agendamento",
+        [
+          92,
+          8,
+          1332280.0
+        ]
+      ],
+      [
+        "Esquina 1",
+        [
+          185,
+          5,
+          837989.89
+        ]
+      ],
+      [
+        "Igreja",
+        [
+          58,
+          5,
+          667900.0
+        ]
+      ],
+      [
+        "Sem local",
+        [
+          21,
+          4,
+          420690.0
+        ]
+      ]
+    ]
   },
-  {
-   "mes": "Abr",
-   "casais": 386,
-   "vendas": 52,
-   "vgv": 4424698.0,
-   "cancel": 51,
-   "q": 283,
-   "nq": 102,
-   "brindes_q": 666,
-   "brindes_v": 57853.03,
-   "bruto_q": 103,
-   "bruto_v": 8794779.0,
-   "cancel_q": 51,
-   "cancel_v": 4370081.0,
-   "ativo_q": 52,
-   "ativo_v": 4424698.0
+  "ranking_funcao_meta": {
+    "captador": {
+      "profissionais": 56,
+      "atendimentos_atribuidos": 5099,
+      "compradores_atribuidos": 466,
+      "vgv_atribuido": 58918807.17,
+      "locais_atendimentos": 5099,
+      "locais_compradores": 466,
+      "locais_vgv": 58918807.17
+    },
+    "consultor": {
+      "profissionais": 50,
+      "atendimentos_atribuidos": 5099,
+      "compradores_atribuidos": 466,
+      "vgv_atribuido": 58918807.17,
+      "locais_atendimentos": 5099,
+      "locais_compradores": 466,
+      "locais_vgv": 58918807.17
+    },
+    "closer": {
+      "profissionais": 33,
+      "atendimentos_atribuidos": 5058,
+      "compradores_atribuidos": 466,
+      "vgv_atribuido": 58918807.17,
+      "locais_atendimentos": 5058,
+      "locais_compradores": 466,
+      "locais_vgv": 58918807.17
+    },
+    "todos": {
+      "profissionais": 108,
+      "atendimentos_atribuidos": 14489,
+      "compradores_atribuidos": 1324,
+      "vgv_atribuido": 166240852.87,
+      "locais_atendimentos": 5099,
+      "locais_compradores": 466,
+      "locais_vgv": 58918807.17
+    }
   },
-  {
-   "mes": "Mai",
-   "casais": 413,
-   "vendas": 64,
-   "vgv": 5702420.0,
-   "cancel": 53,
-   "q": 272,
-   "nq": 136,
-   "brindes_q": 720,
-   "brindes_v": 63232.48,
-   "bruto_q": 117,
-   "bruto_v": 10239064.0,
-   "cancel_q": 53,
-   "cancel_v": 4536644.0,
-   "ativo_q": 64,
-   "ativo_v": 5702420.0
-  },
-  {
-   "mes": "Jun",
-   "casais": 464,
-   "vendas": 58,
-   "vgv": 5120600.0,
-   "cancel": 59,
-   "q": 317,
-   "nq": 144,
-   "brindes_q": 849,
-   "brindes_v": 73143.55,
-   "bruto_q": 117,
-   "bruto_v": 10362620.0,
-   "cancel_q": 59,
-   "cancel_v": 5242020.0,
-   "ativo_q": 58,
-   "ativo_v": 5120600.0
-  },
-  {
-   "mes": "Jul",
-   "casais": 717,
-   "vendas": 90,
-   "vgv": 7384600.0,
-   "cancel": 92,
-   "q": 532,
-   "nq": 182,
-   "brindes_q": 1777,
-   "brindes_v": 141821.16,
-   "bruto_q": 182,
-   "bruto_v": 15162876.0,
-   "cancel_q": 92,
-   "cancel_v": 7778276.0,
-   "ativo_q": 90,
-   "ativo_v": 7384600.0
-  },
-  {
-   "mes": "Ago",
-   "casais": 384,
-   "vendas": 79,
-   "vgv": 6465734.16,
-   "cancel": 35,
-   "q": 261,
-   "nq": 123,
-   "brindes_q": 1070,
-   "brindes_v": 82381.4,
-   "bruto_q": 114,
-   "bruto_v": 9482310.07,
-   "cancel_q": 35,
-   "cancel_v": 3016575.91,
-   "ativo_q": 79,
-   "ativo_v": 6465734.16
-  },
-  {
-   "mes": "Set",
-   "casais": 444,
-   "vendas": 51,
-   "vgv": 4431150.0,
-   "cancel": 54,
-   "q": 293,
-   "nq": 148,
-   "brindes_q": 1371,
-   "brindes_v": 104662.89,
-   "bruto_q": 105,
-   "bruto_v": 8961589.96,
-   "cancel_q": 54,
-   "cancel_v": 4530439.96,
-   "ativo_q": 51,
-   "ativo_v": 4431150.0
-  },
-  {
-   "mes": "Out",
-   "casais": 429,
-   "vendas": 53,
-   "vgv": 4365228.0,
-   "cancel": 34,
-   "q": 282,
-   "nq": 145,
-   "brindes_q": 1367,
-   "brindes_v": 106278.75,
-   "bruto_q": 87,
-   "bruto_v": 7382302.0,
-   "cancel_q": 34,
-   "cancel_v": 3017074.0,
-   "ativo_q": 53,
-   "ativo_v": 4365228.0
-  },
-  {
-   "mes": "Nov",
-   "casais": 490,
-   "vendas": 86,
-   "vgv": 7140592.8,
-   "cancel": 38,
-   "q": 306,
-   "nq": 180,
-   "brindes_q": 1417,
-   "brindes_v": 112267.03,
-   "bruto_q": 124,
-   "bruto_v": 10404362.8,
-   "cancel_q": 38,
-   "cancel_v": 3263770.0,
-   "ativo_q": 86,
-   "ativo_v": 7140592.8
-  },
-  {
-   "mes": "Dez*",
-   "casais": 472,
-   "vendas": 69,
-   "vgv": 5994837.16,
-   "cancel": 5,
-   "q": 286,
-   "nq": 180,
-   "brindes_q": 1155,
-   "brindes_v": 96129.63,
-   "bruto_q": 74,
-   "bruto_v": 6392837.16,
-   "cancel_q": 5,
-   "cancel_v": 398000.0,
-   "ativo_q": 69,
-   "ativo_v": 5994837.16
-  }
- ],
- "ranking": [
-  [
-   "Ana Caroline",
-   [
-    244,
-    35,
-    4366634.16
-   ]
-  ],
-  [
-   "Pedro Henrique Gomes Santos",
-   [
-    366,
-    32,
-    4275000.0
-   ]
-  ],
-  [
-   "Josyene Freitas",
-   [
-    232,
-    29,
-    3738898.0
-   ]
-  ],
-  [
-   "Larissa Ribeiro",
-   [
-    194,
-    30,
-    3502916.08
-   ]
-  ],
-  [
-   "Ricardo Maltchik",
-   [
-    370,
-    23,
-    3084600.0
-   ]
-  ],
-  [
-   "Paulo Victor Ortiz",
-   [
-    209,
-    26,
-    2877688.0
-   ]
-  ],
-  [
-   "Jessica Barbosa",
-   [
-    168,
-    17,
-    2550890.0
-   ]
-  ],
-  [
-   "Andre Carriço",
-   [
-    144,
-    14,
-    2359420.0
-   ]
-  ],
-  [
-   "Marcio Alfaia",
-   [
-    130,
-    15,
-    2092300.0
-   ]
-  ],
-  [
-   "Adriano Moreira",
-   [
-    195,
-    16,
-    2064600.0
-   ]
-  ],
-  [
-   "Manara Alexandre Sousa",
-   [
-    77,
-    12,
-    1961200.0
-   ]
-  ],
-  [
-   "Marlon Cruz Goncalves",
-   [
-    90,
-    16,
-    1831100.0
-   ]
-  ],
-  [
-   "Matheus Domingos Santos",
-   [
-    166,
-    11,
-    1747700.0
-   ]
-  ],
-  [
-   "Larissa Vitoria",
-   [
-    120,
-    11,
-    1613080.0
-   ]
-  ],
-  [
-   "Francisco Antonio Rodrigues",
-   [
-    121,
-    12,
-    1595080.0
-   ]
-  ]
- ],
- "locais": [
-  [
-   "Parque Dreams",
-   [
-    3373,
-    326,
-    40093350.12
-   ]
-  ],
-  [
-   "Baden Baden",
-   [
-    655,
-    50,
-    6586600.0
-   ]
-  ],
-  [
-   "Frente Da Sala Dream",
-   [
-    525,
-    33,
-    4015997.16
-   ]
-  ],
-  [
-   "Renner",
-   [
-    55,
-    12,
-    1554000.0
-   ]
-  ],
-  [
-   "Agendamento",
-   [
-    92,
-    8,
-    1332280.0
-   ]
-  ],
-  [
-   "Esquina 1",
-   [
-    185,
-    5,
-    837989.89
-   ]
-  ],
-  [
-   "Igreja",
-   [
-    58,
-    5,
-    667900.0
-   ]
-  ],
-  [
-   "Sem local",
-   [
-    22,
-    4,
-    420690.0
-   ]
-  ]
- ],
- "regra": "Vendas em COTAS: bruto = ativo + cancelado. CANCELADO/CANCELMESA/CANCELADOREV contam como cota cancelada. Em linha mista, o Valor vendido e rateado igualmente entre as cotas da linha. Ranking/locais seguem em compradores, rotulados."
+  "ranking_regra": "Ranking por função sobre 5.099 atendimentos Encerrado: jan-nov do arquivo anual + dezembro das salas até 21/12/2026. Captador=Promotor de marketing, Consultor=Liner, Closer=Closer. Comprador ativo = linha com ao menos 1 cota ATIVO; VGV é o valor inteiro da linha. Uma pessoa pode aparecer em mais de uma função. Em Todos, a mesma pessoa conta uma vez por atendimento mesmo ocupando duas funções nele; a soma entre profissionais não é o total de atendimentos porque cada atendimento pode ter captador, consultor e closer. Locais acompanham o filtro: entram atendimentos com a função selecionada preenchida (Todos = todos)."
 }
