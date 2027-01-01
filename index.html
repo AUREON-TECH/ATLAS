@@ -55,6 +55,7 @@ th:first-child,td:first-child{text-align:left}th{color:#d4af37}.scroll{overflow-
 .busca-row button{min-height:48px;border:1px solid #4a3a14;border-radius:12px;background:#151105;color:#f1d27a;padding:12px 14px;font:700 14px Inter,system-ui,Arial,sans-serif;cursor:pointer;white-space:nowrap}
 .busca-resultado{color:#cfcfcf;font-size:13px;line-height:1.6;margin:0 0 10px;min-height:0}
 .busca-resultado:empty{margin:0}
+.sugestoes-busca{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}.sugestoes-busca span{color:#b8a888;font-weight:700}.sugestoes-busca button{min-height:44px;border:1px solid #8a6d1f;border-radius:999px;background:#1a1405;color:#f1d27a;padding:10px 14px;font:700 13px Inter,system-ui,Arial,sans-serif;cursor:pointer}.sugestoes-busca button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 #ranking-body tr.destaque td{background:rgba(212,175,55,.16);color:#fff;font-weight:700}
 
 .atalhos{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 2px}
@@ -734,6 +735,48 @@ function atlasDetalheLocal(nome){
   const fecharCompLocal=document.getElementById('fechar-comparacao-local');
   if(fecharCompLocal)fecharCompLocal.addEventListener('click',()=>{const alvo={a:nome,b:localComparado,role:atlasRole};localComparado=null;compararLocalAberto=false;atlasDetalheLocal(nome);atlasEsquecerPar(ATLAS_PAR_LOCAL,alvo);});
 }
+
+function atlasDistancia(a,b){
+  const m=a.length,n=b.length;if(Math.abs(m-n)>3)return 99;
+  let prev=Array.from({length:n+1},(_,j)=>j);
+  for(let i=1;i<=m;i++){const cur=[i];
+    for(let j=1;j<=n;j++)cur[j]=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));
+    prev=cur;}
+  return prev[n];
+}
+function atlasSugestoes(q,nomes){
+  const termos=q.split(/\s+/).filter(t=>t.length>=3);
+  if(!termos.length)return [];
+  const pontuados=[];
+  nomes.forEach(nome=>{
+    const palavras=atlasNorm(nome).split(/[^a-z0-9]+/).filter(Boolean);
+    let pior=0;
+    termos.forEach(t=>{
+      let melhor=99;
+      palavras.forEach(pal=>{melhor=Math.min(melhor,atlasDistancia(t,pal));});
+      pior=Math.max(pior,melhor);
+    });
+    const limite=termos.some(t=>t.length>=7)?2:1;
+    if(pior<=limite)pontuados.push({nome:nome,d:pior});
+  });
+  return pontuados.sort((x,y)=>x.d-y.d).slice(0,3).map(x=>x.nome);
+}
+function atlasMostrarSugestoes(out,input,valorDigitado,fraseVazia,nomes,aoTocar){
+  const sug=atlasSugestoes(atlasNorm(input.value),nomes);
+  if(!sug.length){out.textContent=fraseVazia;return;}
+  out.innerHTML='';
+  const texto=document.createElement('span');
+  texto.textContent='Nada com “'+valorDigitado+'”. ';
+  const rotulo=document.createElement('span');rotulo.textContent='Você quis dizer:';
+  const caixa=document.createElement('span');caixa.className='sugestoes-busca';
+  caixa.appendChild(rotulo);
+  sug.forEach(nome=>{
+    const btn=document.createElement('button');btn.type='button';btn.textContent=nome;
+    btn.addEventListener('click',()=>{input.value=nome;aoTocar();input.focus();});
+    caixa.appendChild(btn);
+  });
+  out.appendChild(texto);out.appendChild(caixa);
+}
 function atlasBuscaLocal(){
   const input=document.getElementById('busca-local');
   const q=atlasNorm(input.value);
@@ -759,7 +802,7 @@ function atlasBuscaLocal(){
   }
   if(!q){out.textContent='';return;}
   if(!achados.length){
-    out.textContent='Nenhum local com “'+input.value.trim()+'” na lista de '+ROLE_LABEL[atlasRole]+'. Limpe a busca pra ver todos os '+items.length+' locais.';
+    atlasMostrarSugestoes(out,input,input.value.trim(),'Nenhum local com “'+input.value.trim()+'” na lista de '+ROLE_LABEL[atlasRole]+'. Limpe a busca pra ver todos os '+items.length+' locais.',items.map(it=>it[0]),atlasBuscaLocal);
   }else if(achados.length===1){
     const i=achados[0],it=items[i];
     out.textContent=it[0]+' — '+(i+1)+'º local por '+ORDEM_NOME[ordemLocais]+' · '+it[1][0]+' atend. · '+it[1][1]+' compradores · conversão '+atlasPct(it[1][1],it[1][0])+'. Toque nele pra ver o detalhe.';
@@ -796,7 +839,7 @@ function atlasBusca(){
     sep.style.display=algumPequenoVisivel?'':'none';
   }
   if(!achados.length){
-    out.textContent='Ninguém com “'+input.value.trim()+'” no top 15 de '+ROLE_LABEL[atlasRole]+'. A busca vale só dentro do top 15 desta tela — troque a função acima pra procurar na outra lista.';
+    atlasMostrarSugestoes(out,input,input.value.trim(),'Nada com “'+input.value.trim()+'” no top 15 de '+ROLE_LABEL[atlasRole]+'. A busca vale só dentro do top 15 desta tela — troque a função acima pra procurar na outra lista.',items.map(it=>it[0]),atlasBusca);
   }else if(achados.length===1){
     const i=achados[0],it=items[i];
     out.textContent=it[0]+' — '+(i+1)+'º de 15 por '+ORDEM_RANKING_NOME[ordemRanking]+' no top de '+ROLE_LABEL[atlasRole]+' · '+it[1][0]+' atend. · '+it[1][1]+' compradores · conversão '+atlasPct(it[1][1],it[1][0])+' · '+atlasMoney(it[1][2])+' de VGV da linha.';
